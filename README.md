@@ -2,7 +2,7 @@
 
 **Continúa tu trabajo de claude.ai en otra cuenta cuando una conversación se queda sin contexto o sin uso.**
 
-Extensión para Chrome, Firefox y Zen que exporta la conversación (o el proyecto) que tienes abierto en claude.ai a un ZIP en tu ordenador, organizado para que puedas llevar lo imprescindible a un chat nuevo y seguir donde lo dejaste.
+Extensión para Firefox y Zen (también instalable a mano en Chrome, Edge y Brave) que exporta la conversación (o el proyecto) que tienes abierto en claude.ai a un ZIP en tu ordenador, organizado para que puedas llevar lo imprescindible a un chat nuevo y seguir donde lo dejaste.
 
 > **Extensión independiente y no oficial.** No está afiliada a Anthropic ni respaldada por ella. "Claude" es una marca de Anthropic.
 
@@ -30,7 +30,7 @@ Más detalle en [docs/estructura-zip.md](docs/estructura-zip.md).
 | Navegador | Cómo |
 |---|---|
 | **Firefox y Zen** | Desde la ficha en [addons.mozilla.org](https://addons.mozilla.org) (Zen usa la misma tienda que Firefox). Enlace: pendiente de publicar |
-| **Chrome, Edge, Brave…** | Desde la ficha en la Chrome Web Store. Enlace: pendiente de publicar |
+| **Chrome, Edge, Brave y otros Chromium** | No están en una tienda. Descarga el ZIP de Chrome de la última [Release](../../releases), descomprímelo, abre `chrome://extensions`, activa el *Modo desarrollador* y pulsa *Cargar descomprimida*. |
 | **Desde este repositorio** | Descarga el ZIP de la última [Release](../../releases). Firefox/Zen: `about:debugging#/runtime/this-firefox` → *Cargar complemento temporal* → `manifest.json`. Chrome: `chrome://extensions` → *Modo desarrollador* → *Cargar descomprimida*. |
 
 ## Privacidad
@@ -56,7 +56,7 @@ npm ci                 # instala las versiones exactas del lockfile
 npm run build:ext      # compila: apps/extension/builds/chrome-mv3 y firefox-mv3
 npm run check          # comprobación de tipos + pruebas
 npm run zip:firefox    # ZIP de la extension + ZIP de fuentes (apps/extension/builds/)
-npm run zip:chrome     # ZIP para Chrome Web Store
+npm run zip:chrome     # ZIP para Chrome y otros Chromium
 ```
 
 La compilación es **reproducible**: el ZIP de fuentes genera exactamente los mismos ficheros que el ZIP de la extensión (lo exige Firefox AMO). Detalle en [docs/REVISION_AMO.md](docs/REVISION_AMO.md).
