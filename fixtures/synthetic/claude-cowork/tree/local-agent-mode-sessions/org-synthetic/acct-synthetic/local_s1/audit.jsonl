@@ -1,0 +1,5 @@
+{"type":"system","subtype":"init","session_id":"cli-1"}
+{"type":"user","message":{"role":"user","content":"Make a report."}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Writing."}]}}
+{"type":"user","message":{"role":"user","content":"Message present only in audit.jsonl"}}
+{"type":"result","subtype":"success"}

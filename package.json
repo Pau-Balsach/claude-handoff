@@ -1,0 +1,48 @@
+{
+  "name": "claude-handoff",
+  "version": "0.3.11",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Herramienta de continuidad de proyectos para Claude (Chrome y Firefox). Hito 0-A: nucleo, fixtures sinteticos y parsers.",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/core",
+    "packages/adapters-source/claude-web",
+    "packages/adapters-source/claude-code",
+    "packages/adapters-source/claude-cowork",
+    "packages/file-engine",
+    "packages/version-engine",
+    "packages/secrets",
+    "packages/export",
+    "packages/handoff",
+    "apps/extension"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && npm run typecheck -w apps/extension",
+    "pretest": "npm run prepare:ext",
+    "prepare:ext": "npm exec -w apps/extension -- wxt prepare",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test",
+    "gen:fixtures": "node tools/gen-fixtures.mjs",
+    "package": "node tools/package-release.mjs",
+    "env-report": "node tools/env-report.mjs",
+    "audit": "npm audit",
+    "build:ext": "npm run build -w apps/extension",
+    "test:ext": "vitest run --config vitest.ext.config.ts",
+    "lint:ext": "npm run lint:firefox -w apps/extension",
+    "check:ext": "npm run build:ext && npm run test:ext && npm run lint:ext",
+    "check:all": "npm run check && npm run check:ext && npm audit",
+    "postinstall": "npm run prepare:ext",
+    "zip:firefox": "npm run zip:firefox -w apps/extension",
+    "zip:chrome": "npm run zip:chrome -w apps/extension"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "fflate": "^0.8.2",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.2"
+  }
+}

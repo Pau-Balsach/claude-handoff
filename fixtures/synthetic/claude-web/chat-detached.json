@@ -1,0 +1,55 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000009006",
+  "name": "SYNTHETIC detached chat",
+  "current_leaf_message_uuid": "00000000-0000-4000-8000-000000000052",
+  "chat_messages": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000051",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "sender": "human",
+      "created_at": "2026-01-01T10:51:00.000Z",
+      "text": "Question.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Question."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000052",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000051",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:52:00.000Z",
+      "text": "Answer.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Answer."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000053",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000999",
+      "sender": "human",
+      "created_at": "2026-01-01T10:53:00.000Z",
+      "text": "Parent is not in the response.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Parent is not in the response."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    }
+  ]
+}

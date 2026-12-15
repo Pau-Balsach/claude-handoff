@@ -1,0 +1,157 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000009001",
+  "name": "SYNTHETIC branching chat",
+  "created_at": "2026-01-01T10:00:00.000Z",
+  "updated_at": "2026-01-01T10:20:00.000Z",
+  "model": "synthetic-model",
+  "current_leaf_message_uuid": "00000000-0000-4000-8000-000000000005",
+  "future_top_level_field": {
+    "kept": "unmodeled fields must survive in rawEnvelope"
+  },
+  "chat_messages": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000001",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "sender": "human",
+      "created_at": "2026-01-01T10:01:00.000Z",
+      "text": "Create a parser.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Create a parser."
+        }
+      ],
+      "files": [],
+      "files_v2": [
+        {
+          "file_uuid": "00000000-0000-4000-8000-000000007001",
+          "file_name": "spec.pdf",
+          "file_kind": "document"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000002",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000001",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:02:00.000Z",
+      "text": "First draft answer (later regenerated).",
+      "content": [
+        {
+          "type": "text",
+          "text": "First draft answer (later regenerated)."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000006",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000002",
+      "sender": "human",
+      "created_at": "2026-01-01T10:06:00.000Z",
+      "text": "Alternative follow-up on the discarded answer.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Alternative follow-up on the discarded answer."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000007",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000006",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:07:00.000Z",
+      "text": "Answer on the dead branch.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Answer on the dead branch."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000003",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000001",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:03:00.000Z",
+      "text": "Regenerated answer.\nRan a command.",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "Plan the parser."
+        },
+        {
+          "type": "text",
+          "text": "Regenerated answer."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_b1",
+          "name": "bash_tool",
+          "input": {
+            "command": "echo hello"
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_b1",
+          "content": "hello\n",
+          "is_error": false
+        },
+        {
+          "type": "text",
+          "text": "Ran a command."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000004",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000003",
+      "sender": "human",
+      "created_at": "2026-01-01T10:04:00.000Z",
+      "text": "Thanks, now add tests.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Thanks, now add tests."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000005",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000004",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:05:00.000Z",
+      "text": "Done.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Done."
+        },
+        {
+          "type": "future_block",
+          "foo": 1
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    }
+  ]
+}

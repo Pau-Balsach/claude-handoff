@@ -1,0 +1,12 @@
+{
+  "sessionId": "local_s1",
+  "title": "SYNTHETIC Cowork session",
+  "model": "synthetic-model",
+  "cwd": "/sessions/demo",
+  "createdAt": "2026-01-01T10:00:00.000Z",
+  "cliSessionId": "cli-1",
+  "hostLoopMode": true,
+  "futureField": {
+    "kept": true
+  }
+}

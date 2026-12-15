@@ -1,0 +1,138 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000009002",
+  "name": "SYNTHETIC chat with files and failures",
+  "created_at": "2026-01-01T10:00:00.000Z",
+  "updated_at": "2026-01-01T10:30:00.000Z",
+  "model": "synthetic-model",
+  "current_leaf_message_uuid": "00000000-0000-4000-8000-000000000012",
+  "chat_messages": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000010",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "sender": "human",
+      "created_at": "2026-01-01T10:10:00.000Z",
+      "text": "Write a report and a script.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Write a report and a script."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000011",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000010",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:11:00.000Z",
+      "text": "",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_a1",
+          "name": "create_file",
+          "input": {
+            "path": "/mnt/user-data/outputs/report.md",
+            "file_text": "# Report\n\nDraft one.\n"
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_a1",
+          "content": "File created",
+          "is_error": false
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_a2",
+          "name": "str_replace",
+          "input": {
+            "path": "/mnt/user-data/outputs/report.md",
+            "old_str": "Draft one.",
+            "new_str": "Final text."
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_a2",
+          "content": "OK",
+          "is_error": false
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_a3",
+          "name": "str_replace",
+          "input": {
+            "path": "/mnt/user-data/outputs/report.md",
+            "old_str": "does not exist",
+            "new_str": "x"
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_a3",
+          "content": "String not found",
+          "is_error": true
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_a4",
+          "name": "bash_tool",
+          "input": {
+            "command": "cat > /home/claude/script.py << 'EOF'\nprint('hi')\nEOF"
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_a4",
+          "content": "",
+          "is_error": false
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_a5",
+          "name": "bash_tool",
+          "input": {
+            "command": "rm /home/claude/tmp.txt"
+          }
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_a5",
+          "content": "",
+          "is_error": false
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_a6",
+          "name": "create_file",
+          "input": {
+            "path": "/mnt/user-data/outputs/partial.html",
+            "file_text": "<html><body>"
+          }
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000012",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000011",
+      "sender": "human",
+      "created_at": "2026-01-01T10:12:00.000Z",
+      "text": "Continue please.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Continue please."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    }
+  ]
+}

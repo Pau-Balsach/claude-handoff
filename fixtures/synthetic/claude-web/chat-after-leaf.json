@@ -1,0 +1,71 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000009005",
+  "name": "SYNTHETIC after-leaf chat",
+  "current_leaf_message_uuid": "00000000-0000-4000-8000-000000000042",
+  "chat_messages": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000041",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "sender": "human",
+      "created_at": "2026-01-01T10:41:00.000Z",
+      "text": "Question.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Question."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000042",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000041",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:42:00.000Z",
+      "text": "Answer.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Answer."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000043",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000042",
+      "sender": "human",
+      "created_at": "2026-01-01T10:43:00.000Z",
+      "text": "Later turn after the current leaf.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Later turn after the current leaf."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000044",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000043",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:44:00.000Z",
+      "text": "Later reply after the current leaf.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Later reply after the current leaf."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    }
+  ]
+}

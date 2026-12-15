@@ -1,0 +1,37 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000009003",
+  "name": "SYNTHETIC broken graph",
+  "current_leaf_message_uuid": "00000000-0000-4000-8000-000000000021",
+  "chat_messages": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000021",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000022",
+      "sender": "human",
+      "created_at": "2026-01-01T10:01:00.000Z",
+      "content": [
+        {
+          "type": "text",
+          "text": "A"
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000022",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000021",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:02:00.000Z",
+      "content": [
+        {
+          "type": "text",
+          "text": "B"
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000009004",
+  "name": "SYNTHETIC root edit chat",
+  "created_at": "2026-01-01T10:00:00.000Z",
+  "updated_at": "2026-01-01T10:10:00.000Z",
+  "model": "synthetic-model",
+  "current_leaf_message_uuid": "00000000-0000-4000-8000-000000000036",
+  "chat_messages": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000031",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "sender": "human",
+      "created_at": "2026-01-01T10:31:00.000Z",
+      "text": "First wording of the first prompt (later edited).",
+      "content": [
+        {
+          "type": "text",
+          "text": "First wording of the first prompt (later edited)."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": [],
+      "index": 0,
+      "updated_at": "2026-01-01T10:00:00.000Z",
+      "truncated": false,
+      "stop_reason": "stop_sequence",
+      "sync_sources": [],
+      "input_mode": "text"
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000032",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000031",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:32:00.000Z",
+      "text": "Answer to the first wording.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Answer to the first wording."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": [],
+      "index": 1,
+      "updated_at": "2026-01-01T10:01:00.000Z",
+      "truncated": false,
+      "stop_reason": "stop_sequence",
+      "sync_sources": [],
+      "input_mode": "text"
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000033",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "sender": "human",
+      "created_at": "2026-01-01T10:33:00.000Z",
+      "text": "Edited wording of the first prompt.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Edited wording of the first prompt."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": [],
+      "index": 2,
+      "updated_at": "2026-01-01T10:02:00.000Z",
+      "truncated": false,
+      "stop_reason": "stop_sequence",
+      "sync_sources": [],
+      "input_mode": "text"
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000034",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000033",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:34:00.000Z",
+      "text": "Answer to the edited wording.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Answer to the edited wording."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": [],
+      "index": 3,
+      "updated_at": "2026-01-01T10:03:00.000Z",
+      "truncated": false,
+      "stop_reason": "stop_sequence",
+      "sync_sources": [],
+      "input_mode": "text"
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000035",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000034",
+      "sender": "human",
+      "created_at": "2026-01-01T10:35:00.000Z",
+      "text": "Follow-up.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Follow-up."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": [
+        {
+          "file_name": "note.txt",
+          "file_size": 5
+        }
+      ],
+      "index": 4,
+      "updated_at": "2026-01-01T10:04:00.000Z",
+      "truncated": false,
+      "stop_reason": "stop_sequence",
+      "sync_sources": [],
+      "input_mode": "text"
+    },
+    {
+      "uuid": "00000000-0000-4000-8000-000000000036",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000035",
+      "sender": "assistant",
+      "created_at": "2026-01-01T10:36:00.000Z",
+      "text": "Reply to the follow-up.",
+      "content": [
+        {
+          "type": "text",
+          "text": "Reply to the follow-up."
+        }
+      ],
+      "files": [],
+      "files_v2": [],
+      "attachments": [],
+      "index": 5,
+      "updated_at": "2026-01-01T10:05:00.000Z",
+      "truncated": false,
+      "stop_reason": "stop_sequence",
+      "sync_sources": [],
+      "input_mode": "text"
+    }
+  ]
+}
