@@ -29,7 +29,7 @@ Más detalle en [docs/estructura-zip.md](docs/estructura-zip.md).
 
 | Navegador | Cómo |
 |---|---|
-| **Firefox y Zen** | Desde la ficha en [addons.mozilla.org](https://addons.mozilla.org) (Zen usa la misma tienda que Firefox). Enlace: pendiente de publicar |
+| **Firefox y Zen** | Desde la ficha en [addons.mozilla.org](https://addons.mozilla.org) (Zen usa la misma tienda que Firefox). **Enlace directo: https://addons.mozilla.org/addon/claude-handoff/** |
 | **Chrome, Edge, Brave y otros Chromium** | No están en una tienda. Descarga el ZIP de Chrome de la última [Release](../../releases), descomprímelo, abre `chrome://extensions`, activa el *Modo desarrollador* y pulsa *Cargar descomprimida*. |
 | **Desde este repositorio** | Descarga el ZIP de la última [Release](../../releases). Firefox/Zen: `about:debugging#/runtime/this-firefox` → *Cargar complemento temporal* → `manifest.json`. Chrome: `chrome://extensions` → *Modo desarrollador* → *Cargar descomprimida*. |
 
